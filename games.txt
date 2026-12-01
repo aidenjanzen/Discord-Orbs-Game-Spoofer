@@ -159,6 +159,9 @@ Honkai: Star Rail
 Hunt: Showdown 1896
 ..\win_x64\HuntGame.exe
 
+Invokers: Titan Legacy
+..\InvokersLauncher\Invokers.exe
+
 Kritika
 ..\Win64\jf.exe
 
