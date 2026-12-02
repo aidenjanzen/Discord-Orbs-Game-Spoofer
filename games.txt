@@ -273,6 +273,10 @@ Rune Diсe
 Runescape
 ..\win64\runescape.exe
 
+Subnautica 2
+..\Subnautica2\Subnautica2.exe
+..\Subnautica2\Binaries\Win64\Subnautica2-Win64-Shipping.exe
+
 Shift At Midnight
 ..\Shift At Midnight Demo\ShiftAtMidnight.exe
 
