@@ -202,7 +202,7 @@ Nekome: Nazi Hunter
 NTE: Neverness to Everness
 ..\Win64\HTGame.exe
 
-OldSchool RuneScape
+Old School RuneScape
 ..\win64\osclient.exe
 
 Once Human
@@ -216,6 +216,9 @@ Opera
 
 Path of Exile 2
 ..\Path of Exile 2\pathofexile.exe
+
+Petit Planet
+..\Win64\petitplanet.exe
 
 PUBG: Battlegrounds
 ..\Win64\TslGame.exe
