@@ -25,6 +25,10 @@ ARKHERON
 Arknights Endfield
 ..\EndField Game\Endfield.exe
 
+ARK: Survival Ascended
+..\ARK Survival Ascended\ArkAscended.exe
+..\ARK Survival Ascended\ShooterGame\Binaries\Win64\ArkAscended.exe
+
 Assassin's Creed Black Flag Resynced
 ..\Assassin's Creed Black Flag Resynced\ACBlackFlag.exe
 
@@ -77,6 +81,9 @@ Clive Barker's Hellraiser: Revival
 Delta Force
 ..\Win64\DeltaForceClient-Win64-Shipping.exe
 
+Dead Rising Deluxe Remaster
+..\DEAD RISING DELUXE REMASTER\DRDR.exe
+
 Deadzone Rogue 2
 ..\Win64\deadzone2steam.exe
 
@@ -115,6 +122,9 @@ Escape The Backrooms
 
 EVE Online
 ..\Eve Online\exefile.exe
+
+EXODUS
+..\EXODUS Demo\Exodus.exe
 
 Fallout 4
 ..\Fallout 4\Fallout4.exe
@@ -223,6 +233,9 @@ Path of Exile 2
 Petit Planet
 ..\Win64\petitplanet.exe
 
+Phoenix Wright Ace Attorney Trilogy
+..\Phoenix Wright Ace Attorney Trilogy\PWAAT.exe
+
 PUBG: Battlegrounds
 ..\Win64\TslGame.exe
 
@@ -288,6 +301,9 @@ Shift At Midnight
 
 skate.
 ..\skate\skate.exe
+
+Silver Palace
+..\Win64\SilverPalaceClient-Win64-Shipping.exe
 
 STALZONE
 ..\bin\stalcraftw.exe
