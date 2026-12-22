@@ -308,6 +308,9 @@ Silver Palace
 STALZONE
 ..\bin\stalcraftw.exe
 
+STRANGER THAN HEAVEN
+..\STRANGER THAN HEAVEN\strangerthanheaven.exe
+
 Street Fighter 6
 ..\Street Fighter 6\StreetFighter6.exe
 
